@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        span {
+            border: 3px solid firebrick;
+            padding: 45px;
+            display: inline-block;
+            margin: 34px;
+            width: 212px;
+            /* font-weight: bold; */
+            
+            
+        }
+
+        .q1{
+            /* here display: flex; property will break its line content to the new line. */
+            /* display: flex; */
+
+            /* here display: inline-flex; is a property in which the elments are not go to downward. */
+            display: inline-flex;
+            
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Span is an inline element. Wherever it finds space, it sets/pastes itself there. -->
+    <span class="q1">My second name is</span>
+    <span class="q1">Alexander.</span>
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>CSS Display Property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            border: 4px solid seagreen;
+            color: red;
+        }
+
+        div {
+            border: 4px solid rgb(23, 123, 170);
+
+        }
+
+        span {
+            border: 4px solid firebrick;
+        }
+
+        .dp {
+            display: inline;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- div is block level element. It takes a full line.  -->
+    <div class="box"> Today, in CSS-Display Property, I am a first div😊✌️.</div>
+
+    <br><br>
+
+    <!-- so here this is a 'div', which is block level element and it takes a full width but i set the property "display:inline:" in a css. So it will work as a inline element. If i remove that Property so both "div" will take a separate lines. -->
+
+    <div class="dp">My name is</div>
+    <div class="dp">Sikandar Shah.</div>
+
+    <br><br><br>
+
+    <!-- Span is an inline element. Wherever it finds space, it sets/pastes itself there. -->
+    <span>My name is</span>
+    <span>Muhammad Musa.</span>
+</body>
+
+</html>

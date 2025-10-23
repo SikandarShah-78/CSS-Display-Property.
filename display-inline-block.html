@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>CSS Display:Inline-block Property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        span {
+            border: 3px solid firebrick;
+            padding: 45px;
+            display: inline-block;
+            margin: 34px;
+            width: 212px;
+            font-weight: bold;
+        }
+
+        .box {
+            /* if we use this property "display: none;" so the div will be remove from the website. */
+
+            /* display: none; */
+
+            /* here we use the property "visibility: hidden;" , it means that the first div is still present on its place, only we hide them, its space will be always here. */
+
+            visibility: hidden;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Span is an inline element. Wherever it finds space, it sets/pastes itself there. -->
+    <span class="box">My second name is</span>
+    <span>Alexander.</span>
+</body>
+
+</html>
